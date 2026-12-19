@@ -1,0 +1,272 @@
+// ============================================================================
+// zx_primer20k.cst -- Sipeed Tang Primer 20K, SOM GW2A-LV18PG256C8/I7
+//                     ZX Spectrum 48K core, top module: zx_top
+//
+// Provenance:
+//   TMDS/LED blocks      : ref/cam2hdmi_top.cst   (same board, same IPs)
+//   clk/rst/keyboard     : ref/mlapaj-speccy/src/zx_spectrum.cst (same board)
+//
+// Dual-ball LOCs (cam2hdmi idiom): the _p / positive-side port of a
+// differential pair carries both balls -- DVI_TX_Top.vo drives them from one
+// TLVDS_OBUF (.O/.OB), so tmds_*_n needs no LOC of its own.
+//
+// Unplaced top inputs (tied low by Gowin for bring-up; wire later):
+//   audio_l[15:0], audio_r[15:0]
+// The joystick ports (jsel/joy0/joy1) are gone: they used to be unplaced
+// top-level inputs, Gowin pulled them up and jsel came out as 5, which made
+// the keyboard overlay mask row $EF entirely (see zx_top.v).
+// ============================================================================
+
+// ------------------------------------------------------------ 27 MHz + reset
+IO_LOC "clk_27" H11;
+IO_PORT "clk_27" IO_TYPE=LVCMOS25 PULL_MODE=UP BANK_VCCIO=2.5;
+
+IO_LOC "rst_n" T10;                          // dock button (other one: C7)
+IO_PORT "rst_n" PULL_MODE=UP BANK_VCCIO=1.8;
+
+// ------------------------------------------------------------------- LEDs
+// user_led = {rst_n_sync, tmds_lock, heartbeat, usb_ok/blink-code}
+// Bank 1 also carries HDMI lane 2 (K14/K15, LVDS25), so its VCCIO is 2.5 V.
+IO_LOC "user_led[0]" L16;
+IO_PORT "user_led[0]" IO_TYPE=LVCMOS25 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "user_led[1]" L14;
+IO_PORT "user_led[1]" IO_TYPE=LVCMOS25 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "user_led[2]" N14;
+IO_PORT "user_led[2]" IO_TYPE=LVCMOS25 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "user_led[3]" N16;
+IO_PORT "user_led[3]" IO_TYPE=LVCMOS25 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=2.5;
+
+// ------------------------------------------------------------ HDMI (TMDS)
+// lane order (cam2hdmi comment "{r,g,b}"): [2]=red [1]=green [0]=blue
+IO_LOC "tmds_clk_p" G16,H15;
+IO_PORT "tmds_clk_p" PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=2.5;
+IO_LOC "tmds_data_p[0]" H14,H16;
+IO_PORT "tmds_data_p[0]" PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=2.5;
+IO_LOC "tmds_data_p[1]" J15,K16;
+IO_PORT "tmds_data_p[1]" PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=2.5;
+IO_LOC "tmds_data_p[2]" K14,K15;
+IO_PORT "tmds_data_p[2]" PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=2.5;
+
+// --------------------------------------------------------- I2S + PA enable
+// PT8211-S on the dock HP path (BL702 not used); PA_EN keeps LPA4809 on.
+// Bank 1 is shared with HDMI lane 2 -> LVCMOS25 (2.5 V); PT8211 VIH is met.
+IO_LOC "i2s_bck" N15;
+IO_PORT "i2s_bck" IO_TYPE=LVCMOS25 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "i2s_ws" P16;
+IO_PORT "i2s_ws" IO_TYPE=LVCMOS25 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "i2s_din" P15;
+IO_PORT "i2s_din" IO_TYPE=LVCMOS25 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "pa_en" R16;
+IO_PORT "pa_en" IO_TYPE=LVCMOS25 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=2.5;
+
+// ---------------------------------------------------- keyboard matrix (13)
+// ZX 48K floating-bus matrix, no diodes: kbd_row_n[7:0] = driven half-rows
+// (active low, one pulled low per KSCAN step), kbd_col_n[4:0] = sensed
+// columns (active low, internal PULLUP). Pin<->bit order follows mlapaj.
+//
+//   row[7]=B11  row[6]=A11  row[5]=B12  row[4]=A14
+//   row[3]=B14  row[2]=A15  row[1]=B13  row[0]=C12
+//   col[4]=T8   col[3]=R8   col[2]=T7   col[1]=T6   col[0]=P6
+IO_LOC "kbd_row_n[7]" B11;
+IO_PORT "kbd_row_n[7]" PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
+IO_LOC "kbd_row_n[6]" A11;
+IO_PORT "kbd_row_n[6]" PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
+IO_LOC "kbd_row_n[5]" B12;
+IO_PORT "kbd_row_n[5]" PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
+IO_LOC "kbd_row_n[4]" A14;
+IO_PORT "kbd_row_n[4]" PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
+IO_LOC "kbd_row_n[3]" B14;
+IO_PORT "kbd_row_n[3]" PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
+IO_LOC "kbd_row_n[2]" A15;
+IO_PORT "kbd_row_n[2]" PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
+IO_LOC "kbd_row_n[1]" B13;
+IO_PORT "kbd_row_n[1]" PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
+IO_LOC "kbd_row_n[0]" C12;
+IO_PORT "kbd_row_n[0]" PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
+IO_LOC "kbd_col_n[4]" T8;
+IO_PORT "kbd_col_n[4]" PULL_MODE=UP BANK_VCCIO=1.8;
+IO_LOC "kbd_col_n[3]" R8;
+IO_PORT "kbd_col_n[3]" PULL_MODE=UP BANK_VCCIO=1.8;
+IO_LOC "kbd_col_n[2]" T7;
+IO_PORT "kbd_col_n[2]" PULL_MODE=UP BANK_VCCIO=1.8;
+IO_LOC "kbd_col_n[1]" T6;
+IO_PORT "kbd_col_n[1]" PULL_MODE=UP BANK_VCCIO=1.8;
+IO_LOC "kbd_col_n[0]" P6;
+IO_PORT "kbd_col_n[0]" PULL_MODE=UP BANK_VCCIO=1.8;
+
+// ------------------------------------------------- USB host (dock ULPI PHY)
+// USB3317 on the dock "USB-OTG" port, switch set to HOST.  The PHY supplies
+// CLKOUT (60 MHz) and drives DIR/NXT; STP and the PHY RESETB come from us.
+//
+// VCCIO: DIR/NXT sit in bank 1, which is shared with the HDMI LVDS pairs and
+// therefore runs at 2.5 V -- which also means the PHY's ULPI I/O rail is 2.5 V
+// on this board, so banks 0/2 get 2.5 V as well.  RESETB (F10) is bank 7, i.e.
+// the same 1.8 V rail as the ZX matrix rows.
+IO_LOC "ulpi_data[0]" G11;
+IO_PORT "ulpi_data[0]" IO_TYPE=LVCMOS25 PULL_MODE=DOWN DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "ulpi_data[1]" H12;
+IO_PORT "ulpi_data[1]" IO_TYPE=LVCMOS25 PULL_MODE=DOWN DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "ulpi_data[2]" J12;
+IO_PORT "ulpi_data[2]" IO_TYPE=LVCMOS25 PULL_MODE=DOWN DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "ulpi_data[3]" H13;
+IO_PORT "ulpi_data[3]" IO_TYPE=LVCMOS25 PULL_MODE=DOWN DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "ulpi_data[4]" T14;
+IO_PORT "ulpi_data[4]" IO_TYPE=LVCMOS25 PULL_MODE=DOWN DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "ulpi_data[5]" R13;
+IO_PORT "ulpi_data[5]" IO_TYPE=LVCMOS25 PULL_MODE=DOWN DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "ulpi_data[6]" P13;
+IO_PORT "ulpi_data[6]" IO_TYPE=LVCMOS25 PULL_MODE=DOWN DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "ulpi_data[7]" R12;
+IO_PORT "ulpi_data[7]" IO_TYPE=LVCMOS25 PULL_MODE=DOWN DRIVE=8 BANK_VCCIO=2.5;
+
+IO_LOC "ulpi_clk" T15;                        // PHY CLKOUT, 60 MHz
+IO_PORT "ulpi_clk" IO_TYPE=LVCMOS25 PULL_MODE=NONE BANK_VCCIO=2.5;
+IO_LOC "ulpi_dir" K12;
+// Weak pull-down on purpose: if the PHY tri-states DIR (as it does while it
+// is held in reset or in a low-power state) the pin now reads 0, so the UART
+// log can tell "PHY drives DIR high" from "nobody drives DIR".
+IO_PORT "ulpi_dir" IO_TYPE=LVCMOS25 PULL_MODE=DOWN BANK_VCCIO=2.5;
+IO_LOC "ulpi_nxt" K13;
+// ... and a pull-up here for the same reason (NXT idles low when driven).
+IO_PORT "ulpi_nxt" IO_TYPE=LVCMOS25 PULL_MODE=UP BANK_VCCIO=2.5;
+IO_LOC "ulpi_stp" K11;
+IO_PORT "ulpi_stp" IO_TYPE=LVCMOS25 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=2.5;
+
+IO_LOC "ulpi_rst_n" F10;                      // PHY RESETB, tied high in RTL
+IO_PORT "ulpi_rst_n" IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
+
+// ------------------------------------------------- debug UART (BL702)
+// FPGA TX into the BL702 UART1 RX; 115200 8N1.  Bank 2 runs at 2.5 V.
+IO_LOC "dbg_txd" M11;
+IO_PORT "dbg_txd" IO_TYPE=LVCMOS25 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=2.5;
+
+// --------------------------------------------------- DivMMC: TF slot (M1)
+// SPI mode, bit-banged by the DivMMC at the Z80 clock: no timing constraint
+// is needed (SCK is at most 3.5 MHz and is generated in logic).
+// N10/R14/N11 are in bank 2 (the ULPI bank), so they follow its 2.5 V, as the
+// reference projects for this board do.  MISO has a pull-up so an empty slot
+// reads 1s instead of floating.
+IO_LOC "sd_clk" N10;
+IO_PORT "sd_clk" IO_TYPE=LVCMOS25 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "sd_mosi" R14;
+IO_PORT "sd_mosi" IO_TYPE=LVCMOS25 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "sd_cs" N11;
+IO_PORT "sd_cs" IO_TYPE=LVCMOS25 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "sd_miso" M8;
+IO_PORT "sd_miso" IO_TYPE=LVCMOS18 PULL_MODE=UP BANK_VCCIO=1.8;
+
+// Dock button #2 (the one that is not rst_n/T10) -> NMI for the DivMMC.
+// C7 is in bank 6, the bank DDR3 lives in, so the bank runs at 1.5 V (SSTL15)
+// and this pin must be LVCMOS15/1.5.  It is a passive button to GND, so the
+// internal pull-up to 1.5 V drives it and the input threshold (~0.75 V) is met;
+// Gowin refused the whole build otherwise (CT1136, 11.12.2026).
+IO_LOC "btn_nmi" C7;
+IO_PORT "btn_nmi" IO_TYPE=LVCMOS15 PULL_MODE=UP BANK_VCCIO=1.5;
+
+// ============================================================================
+// DDR3 pins of the Tang Primer 20K SOM (banks 4/5/6, SSTL15, 1.5 V)  [M1]
+// ----------------------------------------------------------------------------
+// Copied verbatim from Sipeed: TangPrimer-20K-example, DDR-test/
+// LicheeTang20K_DDR_Test/src/ddr3.cst (Gowin 1.9.8.05, same part number).
+// The pristine vendor file is kept at ref/ddr3_som_sipeed.cst for diffing.
+//
+// KEPT IN THIS FILE ON PURPOSE: Gowin EDA applies exactly ONE physical
+// constraint file per project.  When the .gprj listed a second .cst, the
+// generated pnr/cmd.do carried only " -cst ...\ddr3_som.cst " and EVERY board
+// pin (clk_27, rst_n, TMDS, ULPI, keyboard, SD, LEDs, dbg_txd) was lost to
+// automatic placement - the image produced no HDMI signal and no UART.
+// Do not split this file, and do not add another .cst to the project.
+// Port names match rtl/ddr3_mem.v one to one; do not rename entries.
+// Dual-ball pairs use a single IO_LOC ("ddr_ck" J1,J3 / "ddr_dqs[0]" G2,G3).
+// ============================================================================
+
+IO_LOC "ddr_bank[2]" H5;
+IO_PORT "ddr_bank[2]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_bank[1]" D3;
+IO_PORT "ddr_bank[1]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_bank[0]" H4;
+IO_PORT "ddr_bank[0]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[13]" C8;
+IO_PORT "ddr_addr[13]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[12]" A3;
+IO_PORT "ddr_addr[12]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[11]" B7;
+IO_PORT "ddr_addr[11]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[10]" K3;
+IO_PORT "ddr_addr[10]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[9]" F9;
+IO_PORT "ddr_addr[9]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[8]" A5;
+IO_PORT "ddr_addr[8]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[7]" D8;
+IO_PORT "ddr_addr[7]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[6]" B1;
+IO_PORT "ddr_addr[6]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[5]" E6;
+IO_PORT "ddr_addr[5]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[4]" C4;
+IO_PORT "ddr_addr[4]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[3]" F8;
+IO_PORT "ddr_addr[3]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[2]" D6;
+IO_PORT "ddr_addr[2]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[1]" A4;
+IO_PORT "ddr_addr[1]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[0]" F7;
+IO_PORT "ddr_addr[0]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_odt" R3;
+IO_PORT "ddr_odt" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_cke" J2;
+IO_PORT "ddr_cke" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_we" L2;
+IO_PORT "ddr_we" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_cas" R6;
+IO_PORT "ddr_cas" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_ras" R4;
+IO_PORT "ddr_ras" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_reset_n" B9;
+IO_PORT "ddr_reset_n" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_ck" J1,J3;
+IO_PORT "ddr_ck" IO_TYPE=SSTL15D PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dm[1]" K5;
+IO_PORT "ddr_dm[1]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dm[0]" G1;
+IO_PORT "ddr_dm[0]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[15]" M2;
+IO_PORT "ddr_dq[15]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[14]" R1;
+IO_PORT "ddr_dq[14]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[13]" H3;
+IO_PORT "ddr_dq[13]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[12]" P4;
+IO_PORT "ddr_dq[12]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[11]" L1;
+IO_PORT "ddr_dq[11]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[10]" N2;
+IO_PORT "ddr_dq[10]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[9]" K4;
+IO_PORT "ddr_dq[9]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[8]" M3;
+IO_PORT "ddr_dq[8]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[7]" B3;
+IO_PORT "ddr_dq[7]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[6]" E1;
+IO_PORT "ddr_dq[6]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[5]" C1;
+IO_PORT "ddr_dq[5]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[4]" E2;
+IO_PORT "ddr_dq[4]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[3]" F3;
+IO_PORT "ddr_dq[3]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[2]" F4;
+IO_PORT "ddr_dq[2]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[1]" F5;
+IO_PORT "ddr_dq[1]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[0]" G5;
+IO_PORT "ddr_dq[0]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 VREF=INTERNAL BANK_VCCIO=1.5;
+IO_LOC "ddr_dqs[1]" J5,K6;
+IO_PORT "ddr_dqs[1]" IO_TYPE=SSTL15D PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dqs[0]" G2,G3;
+IO_PORT "ddr_dqs[0]" IO_TYPE=SSTL15D PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_cs" P5;
+IO_PORT "ddr_cs" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;

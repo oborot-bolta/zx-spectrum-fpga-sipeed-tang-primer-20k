@@ -1,0 +1,50 @@
+# --- сборка (Gowin) ---
+board/impl/
+board/*.gprj.user
+board/.zx_primer20k.gprj.user
+
+# --- артефакты симуляции ---
+sim/*.vvp
+sim/*.vcd
+sim/*.fst
+*.vcd
+
+# --- кеши инструментов и черновики ревью ---
+.fpa/
+out_review/
+
+# --- захваты телеметрии и артефакты сборки ---
+sim/*.bin
+board/build_*.log
+board/merged.bin
+board/*.timing_paths
+board/*_tr.html
+
+# --- вендорские битстримы (пересобираемые, для чтения) ---
+*.fs
+*.rbf
+ref/**/*.bit
+sim/*.log
+
+# --- local / third-party leftovers ---
+*.bak
+111
+esxdos/
+/.opencode/xingchi-handoff/
+
+# --- рабочий мусор и локальные файлы вне проекта ---
+__pycache__/
+# 640K TRD image: copy source for the HOWTO section "Отдельная проверка автозагрузки DISK.TRD"; not built, not repo content
+board/DISK.TRD
+/aquarium/
+/aquarium.html
+/Prompt
+/scan.py
+/opencode.jsonc
+/handoff/
+/sim/tb_m1probe.v
+/sim/tb_m1probe2.v
+/sim/tb_m1trace.v
+/sim/tb_m1trace2.v
+# jt12_top.v writes this from its `ifdef SIMULATION block (TSFM audio dump)
+jt12.raw

@@ -1,0 +1,118 @@
+FRAME 0: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=110592 border=7 pc=11e0 sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116750 rise=58376 fill=1824 ver=0 HL=71bb DE=7f7f
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=0
+         black rows: v=9999..0 (2x picture: banner 400..431)
+FRAME 1: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=110592 border=7 pc=11e2 sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116750 rise=58375 fill=1824 ver=0 HL=6a9b DE=7f7f
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=0
+         black rows: v=9999..0 (2x picture: banner 400..431)
+FRAME 2: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=110592 border=7 pc=11dc sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116751 rise=58375 fill=1824 ver=0 HL=637b DE=7f7f
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=0
+         black rows: v=9999..0 (2x picture: banner 400..431)
+FRAME 3: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=110592 border=7 pc=11de sp=ffff
+         sysvar: CHARS=xxxx,$5C78=02  ce=116750 rise=58375 fill=1825 ver=0 HL=5c5b DE=7f7f
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=02  buf bits=xx attr=xx sel=0
+         black rows: v=9999..0 (2x picture: banner 400..431)
+FRAME 4: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=8064 wht=110592 border=7 pc=11df sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116750 rise=58375 fill=1824 ver=0 HL=553a DE=7f7f
+         ram: R0[4000]=xx R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=350..431 (2x picture: banner 400..431)
+FRAME 5: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=55552 wht=110592 border=7 pc=11e1 sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116751 rise=58375 fill=1824 ver=0 HL=4e1a DE=7f7f
+         ram: R0[4000]=xx R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=306..431 (2x picture: banner 400..431)
+FRAME 6: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=96768 wht=110592 border=7 pc=11dc sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116750 rise=58376 fill=1824 ver=0 HL=46fa DE=7f7f
+         ram: R0[4000]=xx R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=184..431 (2x picture: banner 400..431)
+FRAME 7: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=136248 wht=110592 border=7 pc=11ee sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116750 rise=58375 fill=1787 ver=14 HL=400d DE=7f7f
+         ram: R0[4000]=00 R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=60..431 (2x picture: banner 400..431)
+FRAME 8: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=172032 wht=110592 border=7 pc=11e8 sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116751 rise=58375 fill=0 ver=686 HL=42bb DE=7f7f
+         ram: R0[4000]=00 R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=50..431 (2x picture: banner 400..431)
+FRAME 9: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=175480 wht=110592 border=7 pc=11e2 sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116750 rise=58375 fill=0 ver=685 HL=4568 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 10: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=178176 wht=110592 border=7 pc=11ee sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116750 rise=58375 fill=0 ver=685 HL=4815 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 11: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=181568 wht=110592 border=7 pc=11e4 sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116751 rise=58376 fill=0 ver=683 HL=4abf DE=7f7f
+         ram: R0[4000]=00 R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+--------------------------------------------------------------
+SIM end: 12 frames, 92564 M1 cycles, INTA=0, starts=1, filler=2753, vec=0
+last M1 (ring):
+  [20] 11e2 a7
+  [21] 11e3 ed
+  [22] 11e4 52
+  [23] 11e5 19
+  [24] 11e6 23
+  [25] 11e7 30
+  [26] 11e9 35
+  [27] 11ea 28
+  [28] 11ec 35
+  [29] 11ed 28
+  [30] 11e2 a7
+  [31] 11e3 ed
+  [0] 11e4 52
+  [1] 11e5 19
+  [2] 11e6 23
+  [3] 11e7 30
+  [4] 11e9 35
+  [5] 11ea 28
+  [6] 11ec 35
+  [7] 11ed 28
+  [8] 11e2 a7
+  [9] 11e3 ed
+  [10] 11e4 52
+  [11] 11e5 19
+  [12] 11e6 23
+  [13] 11e7 30
+  [14] 11e9 35
+  [15] 11ea 28
+  [16] 11ec 35
+  [17] 11ed 28
+  [18] 11e2 a7
+  [19] 11e3 ed
+M1 trace:
+  0: 0000 f3
+  1: 0001 af
+  2: 0002 11
+  3: 0005 c3
+  4: 11cb 47
+  5: 11cc 3e
+  6: 11ce d3
+  7: 11d0 3e
+  8: 11d2 ed
+  9: 11d3 47
+  10: 11d4 00
+  11: 11d5 00
+  12: 11d6 00
+  13: 11d7 00
+  14: 11d8 00
+  15: 11d9 00
+  16: 11da 62
+  17: 11db 6b
+  18: 11dc 36
+  19: 11de 2b
+  20: 11df bc
+  21: 11e0 20
+  22: 11dc 36
+  23: 11de 2b
+  ERROR no M1 fetch at $0038 (IM1 vector)
+  ERROR no INTA observed (ULA INT path)
+  ERROR KSCAN did not sweep all 8 masks (seen=0...)
+  ERROR key F (row 1, col 3) was not seen
+  ERROR last frame black=181568 (expected ~1746 banner pixels)
+  ERROR black rows v=48..431 (2x banner must sit at 400..431)
+  ERROR last frame white=110592 (CLS/paper path?)
+RESULT: FAIL (7 errors)
+--------------------------------------------------------------
+tb_zx_top.v:288: $finish called at 2716005550000 (1ps)

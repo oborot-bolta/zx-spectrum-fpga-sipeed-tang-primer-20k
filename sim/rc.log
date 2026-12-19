@@ -1,0 +1,6 @@
+ok   dst=0000000020 after 5 dst clocks
+ok   dst=0104000000 after 4 dst clocks
+ok   dst=0000000000 after 4 dst clocks
+ok   dst=ffffffffff after 4 dst clocks
+CDC PASS
+tb_cdc_mask.v:62: $finish called at 1646803 (1ps)

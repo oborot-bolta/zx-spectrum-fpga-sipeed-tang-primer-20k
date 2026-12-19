@@ -1,0 +1,204 @@
+  1  2/IOR8B/T13        T13_IOR8B_FPGA_RXO         BL702_UART1_TX
+  2  -                  GND                        
+  3  -                  GND                        
+  4  -                  +5V                        
+  5  -                  +5V                        
+  6  -                  +5V                        
+  7  -                  +5V                        
+  8  -                  GND                        
+  9  -                  GND                        
+ 10  -                  NC                         
+ 11  2/IOR27B/M11       M11_IOR27B_FPGA_TXO        BL702_UART1_RX
+ 12  -                  NC                         
+ 13  -                  GND                        
+ 14  -                  GND                        
+ 15  3/IOR35B/T10       T10_IOR35B_FPGA_~{RST}     Silicone
+ 16  -                  NC                         
+ 17  -                  NC                         
+ 18  -                  NC                         
+ 19  -                  GND                        
+ 20  -                  GND                        
+ 21  -                  NC                         
+ 22  -                  +3V3                       
+ 23  -                  NC                         
+ 24  -                  +3V3                       
+ 25  -                  GND                        
+ 26  -                  GND                        
+ 27  3/IOR53B/T6        DFP_IOR53_N                MIC_BCK
+ 28  1/IOT54B/R16       LVDS_RX5_N                 PA_EN
+ 29  3/IOR53A/P6        DFP_IOR53_P                MIC_WS
+ 30  1/IOT54A/P15       LVDS_RX5_P                 HP_DIN
+ 31  -                  GND                        
+ 32  -                  GND                        
+ 33  3/IOR29A/T7        DFP_IOR29_P                MIC_DAT3
+ 34  1/IOT48B/P16       LVDS_RX4_N                 HP_WS
+ 35  3/IOR29B/R8        DFP_IOR29_N                MIC_DAT2
+ 36  1/IOT48A/N15       LVDS_RX4_P                 HP_BCK
+ 37  -                  GND                        
+ 38  -                  GND                        
+ 39  3/IOR42B/T8        DFP_IOR42_N                MIC_DAT1
+ 40  1/IOT52A/N16       LVDS_RX3_P                 Orange_LED2
+ 41  3/IOR42A/P8        DFP_IOR42_P                MIC_DAT0
+ 42  1/IOT52B/N14       LVDS_RX3_N                 Orange_LED3
+ 43  -                  GND                        
+ 44  1/IOT34A/L16       LVDS_RX2_P                 Orange_LED5
+ 45  3/IOR38A/T9        DFP_IOR38_P                WS2812-DAT
+ 46  1/IOT34B/L14       LVDS_RX2_N                 Orange_LED4
+ 47  3/IOR38B/P9        DFP_IOR38_N                MIC_LED_CLK
+ 48  -                  GND                        
+ 49  -                  GND                        
+ 50  1/IOT4B/K15        LVDS_RX1_N                 HDMI_TX2_N
+ 51  2/IOR24B/P11       DFP_IOR24_N                DVP_D2
+ 52  1/IOT4A/K14        LVDS_RX1_P                 HDMI_TX2_P
+ 53  2/IOR24A/T11       DFP_IOR24_P                DVP_D1
+ 54  -                  GND                        
+ 55  -                  GND                        
+ 56  0/IOT24B/K16       LVDS_TX5_N                 HDMI_TX1_N
+ 57  2/IOR17A/R11       DFP_IOR17_P                DVP_D3
+ 58  0/IOT24A/J15       LVDS_TX5_P                 HDMI_TX1_P
+ 59  2/IOR17B/T12       DFP_IOR17_N                DVP_D0
+ 60  -                  GND                        
+ 61  -                  GND                        
+ 62  0/IOT20B/H16       LVDS_TX4_N                 HDMI_TX0_N
+ 63  2/IOR11A/R12       DFP_IOR11_P                USB_DATA7
+ 64  0/IOT20A/H14       LVDS_TX4_P                 HDMI_TX0_P
+ 65  2/IOR11B/P13       DFP_IOR11_N                USB_DATA6
+ 66  -                  GND                        
+ 67  2/IOR20A/R13       DFP_IOR20_P                USB_DATA5
+ 68  0/IOT16A/G16       LVDS_TX3_P                 HDMI_TXC_P
+ 69  2/IOR20B/T14       DFP_IOR20_N                USB_DATA4
+ 70  0/IOT16B/H15       LVDS_TX3_N                 HDMI_TXC_N
+ 71  -                  GND                        
+ 72  -                  GND                        
+ 73  1/IOT40B/M15       DFP_IOT40_N                DVP_D4
+ 74  1/IOT38B/L13       DFP_IOT38_N                DVP_RST
+ 75  1/IOT40A/M14       DFP_IOT40_P                DVP_D5
+ 76  1/IOT38A/K11       DFP_IOT38_P                USB_STP
+ 77  0/IOR7A/F13        DFP_IOT8_P                 DVP_PCLK
+ 78  1/IOT36B/K12       DFP_IOT36_N                USB_DIR
+ 79  0/IOR7A/G12        DFP_IOT8_N                 DVP_XCLK
+ 80  1/IOT36A/K13       DFP_IOT36_P                USB_NXT
+ 81  2/IOR7A/T15        T15_IOR7A_RPLL1_T_in       USB_CLKOUT
+ 82  -                  NC                         
+ 83  0/IOT22A/J16       DFP_IOT22_P                DVP_D6
+ 84  0/IOT18A/H13       DFP_IOT18_P                USB_DATA3
+ 85  0/IOT22B/J14       DFP_IOT22_N                DVP_D7
+ 86  0/IOT18B/J12       DFP_IOT18_N                USB_DATA2
+ 87  -                  NC                         
+ 88  -                  NC                         
+ 89  0/IOT13B/G14       G14_IOT13B                 DVP_HSYNC
+ 90  0/IOT14B/H12       DFP_IOT14_N                USB_DATA1
+ 91  0/IOT13A/G15       G15_IOT13A                 DVP_VSYNC
+ 92  0/IOT14A/G11       DFP_IOT14_P                USB_DATA0
+ 93  -                  NC                         
+ 94  -                  NC                         
+ 95  0/IOT9A/F14        F14_IOT9A                  DVP_SCL,HDMI_SDA,RTL_PHY_MDC,TP_SDA
+ 96  3/IOR31B/B10       B10_IOR31B_~{RECFG}        SW1
+ 97  0/IOT9B/F16        F16_IOT9B                  DVP_SDA,HDMI_SCL,RTL_PHY_MDIO,TP_SCK
+ 98  3/IOR31A/A13       A13_IOR32A_READY           Orange_LED1
+ 99  -                  NC                         
+100  -                  NC                         
+101  1/IOT44B/E15       DFP_IOT44_N                RGB_LCD_DE
+102  -                  NC                         
+103  1/IOT44A/D14       DFP_IOT44_P                RGB_LCD_VSYNC
+104  -                  NC                         
+105  -                  NC                         
+106  -                  NC                         
+107  7/IOL2B/A15        A15_IOL2B                  RGB_LCD_HSYNC
+108  -                  NC                         
+109  7/IOL2A/B14        B14_IOL2A                  RGB_LCD_B4
+110  -                  NC                         
+111  -                  NC                         
+112  -                  NC                         
+113  7/IOL8B/A14        A14_IOL8B                  RGB_LCD_B3
+114  -                  NC                         
+115  7/IOL8A/B13        B13_IOL8A                  RGB_LCD_B2
+116  -                  NC                         
+117  -                  NC                         
+118  -                  NC                         
+119  7/IOL7A/C12        C12_IOL7A                  RGB_LCD_B1
+120  -                  NC                         
+121  7/IOL7B/B12        B12_IOL7B                  RGB_LCD_B0
+122  -                  NC                         
+123  7/IOL13B/A12       A12_IOL13B                 TP_RST
+124  -                  NC                         
+125  7/IOL15B/C11       C11_IOL15B                 TP_INT
+126  -                  NC                         
+127  -                  GND                        
+128  -                  GND                        
+129  7/IOL13A/B11       B11_IOL13A                 RGB_LCD_G2
+130  0/IOT6A/E16        LVDS_TX2_P                 RTL_PHY_TXEN
+131  7/IOL15A/A11       A11_IOL15A                 RGB_LCD_G1
+132  0/IOT6B/F15        LVDS_TX2_N                 RTL_PHY_RXD0
+133  -                  GND                        
+134  -                  GND                        
+135  3/IOR39A/C10       C10_IOR39A                 DVP_PWDN
+136  3/IOR32B/C13       C13_IOR32B_DONE            Orange_LED0
+137  -                  NC                         
+138  -                  GND                        
+139  -                  GND                        
+140  0/IOT4A/D16        LVDS_TX1_P                 RTL_PHY_TXD0
+141  -                  NC                         
+142  0/IOT4B/E14        LVDS_TX1_N                 RTL_PHY_TXD1
+143  2/IOR25B/B8        B8_IOR25B_JTAG_TMS         BL702_JTAG_TMS
+144  -                  GND                        
+145  -                  GND                        
+146  7/IOL27B/C9        C9_IOL27B                  RTL_PHY_RXD1
+147  2/IOR25A/C6        C6_IOR25A_JTAG_TDO         BL702_JTAG_TDO
+148  7/IOL27A/A9        A9_IOL27A                  RTL_PHY_TXCLK
+149  2/IOR26A/A7        A7_IOR26A_JTAG_TCK         BL702_JTAG_TCK
+150  -                  GND                        
+151  -                  GND                        
+152  1/IOT32B/L12       DFP_IOT32_N                HDMI_CEC
+153  2/IOR26B/A6        A6_IOR26B_JTAG_TDI         BL702_JTAG_TDI
+154  1/IOT32A/J11       DFP_IOT32_P                HDMI_HPD
+155  -                  GND                        
+156  -                  GND                        
+157  4/IOL40B/C7        C7_IOL40B_1V5              Silicone
+158  4/IOL38B/E9        E9_IOL38B_1V5              SW2
+159  4/IOL53B/D7        D7_IOL53B_1V5              Silicone
+160  4/IOL45B/E8        E8_IOL45B_1V5              SW3
+161  -                  GND                        
+162  -                  GND                        
+163  4/IOB48B/T2        T2_IOB48B_1V5              Silicone
+164  -                  GND                        
+165  4/IOB52B/T3        T3_IOB52B_1V5              Silicone
+166  -                  +3V3                       
+167  -                  GND                        
+168  -                  GND                        
+169  4/IOB45B/T4        T4_IOB45B_1V5              SW4
+170  -                  NC                         
+171  4/IOB54B/T5        T5_IOB54B_1V5              SW5
+172  -                  GND                        
+173  -                  GND                        
+174  -                  NC                         
+175  3/IOR51A/N6        N6_IOR51A                  RGB_LCD_R4
+176  7/IOL11A/F10       F10_IOL11A                 RTL_PHY_~{RST},USB_RESET
+177  3/IOR47B/N7        N7_IOR47B                  RGB_LCD_R3
+178  -                  GND                        
+179  -                  GND                        
+180  7/IOL22A/D11       D11_IOL22A                 RGB_LCD_G0
+181  3/IOR36B/N9        N9_IOR36B                  RGB_LCD_R2
+182  7/IOL17A/D10       D10_IOL17A                 RGB_LCD_G5
+183  3/IOR35A/R9        R9_IOR35A_~{FASTRD}        RGB_LCD_CLK
+184  -                  GND                        
+185  -                  GND                        
+186  7/IOL17B/E10       E10_IOL17B                 RGB_LCD_BL
+187  -                  NC                         
+188  -                  NC                         
+189  -                  GND                        
+190  -                  GND                        
+191  3/IOR40A/N8        DFP_IOR40_P                RGB_LCD_R1
+192  3/IOR49A/R7        DFP_IOR49_P                RGB_LCD_G4
+193  3/IOR40B/L9        DFP_IOR40_N                RGB_LCD_R0
+194  3/IOR49B/P7        DFP_IOR49_N                RGB_LCD_G3
+195  -                  GND                        
+196  -                  GND                        
+197  -                  NC                         
+198  3/IOR44A/M6        DFP_IOR44_P                RTL_PHY_CRS
+199  -                  NC                         
+200  3/IOR44B/L8        DFP_IOR44_N                RTL_PHY_RXER
+201  -                  NC                         
+202  -                  NC                         
+203  -                  NC                         
+204  -                  NC                         

@@ -1,0 +1,64 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW2A-18C" pn="GW2A-LV18PG256C8/I7">gw2a18c-011</Device>
+    <FileList>
+        <File path="../rtl/zx_top.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/clkgen.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/zx_rom.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/zx_mem.v" type="file.verilog" enable="1"/>
+<File path="../rtl/divmmc.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/trdos_ovl.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/div_ram.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/ddr3_mem.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/ula.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/render.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/ula_plus.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/ulp_ports.v" type="file.verilog" enable="1"/>
+		<File path="../rtl/saa1099.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/keyboard.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/i2s_pt8211.v" type="file.verilog" enable="1"/>
+      <File path="../rtl/ay38910.v" type="file.verilog" enable="1"/>
+      <File path="../rtl/turbosound.v" type="file.verilog" enable="1"/>
+      <File path="../rtl/ay_test.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/audio_mix.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/hdmi_tmds_enc.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/hdmi_packets.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/hdmi_tx.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/usb/ulpi_link.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/usb/usb_sie.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/usb/ser_fs_link.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/usb/usb_host_ser.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/usb/usb_host_hub.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/usb/hid_kbd.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/usb/usb_host.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/usb/cdc_mask.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/usb/uart_tx.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/usb/usb_log.v" type="file.verilog" enable="1"/>
+<File path="../rtl/usb/usb3317_ser.v" type="file.verilog" enable="1"/>
+<File path="../rtl/usb/hid_bridge.v" type="file.verilog" enable="1"/>
+<File path="../rtl/usb/ser_log.v" type="file.verilog" enable="1"/>
+<File path="../rtl/usb/kbd_probe.v" type="file.verilog" enable="1"/>
+<File path="../rtl/usb/usb_hid_host/usb_hid_host.v" type="file.verilog" enable="1"/>
+<File path="../rtl/usb/usb_hid_host/usb_hid_host_rom.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/cpu/tv80n_sync.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/cpu/tv80/tv80_core.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/cpu/tv80/tv80_mcode.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/cpu/tv80/tv80_alu.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/cpu/tv80/tv80_reg.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/dbg/stat_log.v" type="file.verilog" enable="1"/>
+        <File path="../rtl/dbg/trace_buf.v" type="file.verilog" enable="1"/>
+        <File path="../ip/video_frame_buffer/Video_Frame_Buffer_Top.vo" type="file.verilog" enable="1"/>
+        <File path="../ip/ddr3_memory_interface/DDR3MI.vo" type="file.verilog" enable="1"/>
+        <File path="../ip/dvi_tx/DVI_TX_Top.vo" type="file.verilog" enable="1"/>
+        <!-- ONE .cst ONLY.  Gowin applies a single physical constraint file per
+             project; a second entry silently replaced the board pinout and the
+             resulting image had no clock, no HDMI and no UART.  DDR3 pins live
+             in zx_primer20k.cst (see its header). -->
+        <File path="../constraints/zx_primer20k.cst" type="file.cst" enable="1"/>
+        <File path="../constraints/zx_primer20k.sdc" type="file.sdc" enable="1"/>
+    </FileList>
+</Project>
+

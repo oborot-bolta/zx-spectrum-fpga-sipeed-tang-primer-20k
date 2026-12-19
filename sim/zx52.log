@@ -1,0 +1,271 @@
+FRAME 0: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=110592 border=7 pc=11e0 sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116750 rise=58376 fill=1824 ver=0 HL=71bb DE=7f7f
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=0
+         black rows: v=9999..0 (2x picture: banner 400..431)
+FRAME 1: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=110592 border=7 pc=11e2 sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116750 rise=58375 fill=1824 ver=0 HL=6a9b DE=7f7f
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=0
+         black rows: v=9999..0 (2x picture: banner 400..431)
+FRAME 2: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=110592 border=7 pc=11dc sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116751 rise=58375 fill=1824 ver=0 HL=637b DE=7f7f
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=0
+         black rows: v=9999..0 (2x picture: banner 400..431)
+FRAME 3: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=110592 border=7 pc=11de sp=ffff
+         sysvar: CHARS=xxxx,$5C78=02  ce=116750 rise=58375 fill=1825 ver=0 HL=5c5b DE=7f7f
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=02  buf bits=xx attr=xx sel=0
+         black rows: v=9999..0 (2x picture: banner 400..431)
+FRAME 4: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=8064 wht=110592 border=7 pc=11df sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116750 rise=58375 fill=1824 ver=0 HL=553a DE=7f7f
+         ram: R0[4000]=xx R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=350..431 (2x picture: banner 400..431)
+FRAME 5: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=55552 wht=110592 border=7 pc=11e1 sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116751 rise=58375 fill=1824 ver=0 HL=4e1a DE=7f7f
+         ram: R0[4000]=xx R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=306..431 (2x picture: banner 400..431)
+FRAME 6: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=96768 wht=110592 border=7 pc=11dc sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116750 rise=58376 fill=1824 ver=0 HL=46fa DE=7f7f
+         ram: R0[4000]=xx R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=184..431 (2x picture: banner 400..431)
+FRAME 7: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=136248 wht=110592 border=7 pc=11ee sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116750 rise=58375 fill=1787 ver=14 HL=400d DE=7f7f
+         ram: R0[4000]=00 R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=60..431 (2x picture: banner 400..431)
+FRAME 8: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=172032 wht=110592 border=7 pc=11e8 sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116751 rise=58375 fill=0 ver=686 HL=42bb DE=7f7f
+         ram: R0[4000]=00 R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=50..431 (2x picture: banner 400..431)
+FRAME 9: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=175480 wht=110592 border=7 pc=11e2 sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116750 rise=58375 fill=0 ver=685 HL=4568 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 10: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=178176 wht=110592 border=7 pc=11ee sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116750 rise=58375 fill=0 ver=685 HL=4815 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 11: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=181568 wht=110592 border=7 pc=11e4 sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116751 rise=58376 fill=0 ver=683 HL=4abf DE=7f7f
+         ram: R0[4000]=00 R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 12: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=184320 wht=110592 border=7 pc=11e5 sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116750 rise=58375 fill=0 ver=682 HL=4dea DE=7f7f
+         ram: R0[4000]=00 R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 13: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=187392 wht=110592 border=7 pc=11e6 sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116750 rise=58375 fill=0 ver=685 HL=d097 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 14: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=190464 wht=110592 border=7 pc=11ed sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116751 rise=58375 fill=0 ver=685 HL=52c4 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 15: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=193536 wht=110592 border=7 pc=11e8 sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116750 rise=58375 fill=0 ver=686 HL=5572 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=02 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 16: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196136 wht=110592 border=7 pc=11ea sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116750 rise=58375 fill=0 ver=685 HL=581f DE=7f7f
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=02  buf bits=02 attr=02 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 17: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=11ec sp=ffff
+         sysvar: CHARS=0202,$5C78=02  ce=116751 rise=58376 fill=0 ver=682 HL=5ac9 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=02  buf bits=00 attr=02 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 18: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=11ee sp=ffff
+         sysvar: CHARS=0000,$5C78=00  ce=116750 rise=58375 fill=0 ver=682 HL=5d73 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=00  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 19: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=11ec sp=ffff
+         sysvar: CHARS=0000,$5C78=00  ce=116750 rise=58375 fill=0 ver=685 HL=6020 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=00  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 20: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=11e6 sp=ffff
+         sysvar: CHARS=0000,$5C78=00  ce=116751 rise=58375 fill=0 ver=686 HL=e34e DE=7f7f
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=00  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 21: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=11ed sp=ffff
+         sysvar: CHARS=0000,$5C78=00  ce=116750 rise=58375 fill=0 ver=685 HL=657b DE=7f7f
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=00  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 22: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=11e5 sp=ffff
+         sysvar: CHARS=0000,$5C78=00  ce=116750 rise=58375 fill=0 ver=686 HL=68a9 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=00  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 23: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=11e7 sp=ffff
+         sysvar: CHARS=0000,$5C78=00  ce=116751 rise=58376 fill=0 ver=682 HL=6ad3 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=00  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 24: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=11ea sp=ffff
+         sysvar: CHARS=0000,$5C78=00  ce=116750 rise=58375 fill=0 ver=682 HL=6d7d DE=7f7f
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=00  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 25: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=11e5 sp=ffff
+         sysvar: CHARS=0000,$5C78=00  ce=116750 rise=58375 fill=0 ver=685 HL=7029 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=00  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 26: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=11eb sp=ffff
+         sysvar: CHARS=0000,$5C78=00  ce=116751 rise=58375 fill=0 ver=685 HL=72d7 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=00  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 27: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=11e6 sp=ffff
+         sysvar: CHARS=0000,$5C78=00  ce=116750 rise=58375 fill=0 ver=686 HL=f605 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=00  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 28: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=11ed sp=ffff
+         sysvar: CHARS=0000,$5C78=00  ce=116750 rise=58375 fill=0 ver=685 HL=7832 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=00  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 29: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=11e3 sp=ffff
+         sysvar: CHARS=0000,$5C78=00  ce=116751 rise=58376 fill=0 ver=683 HL=7adc DE=7f7f
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=00  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 30: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=11e5 sp=ffff
+         sysvar: CHARS=0000,$5C78=00  ce=116750 rise=58375 fill=0 ver=682 HL=7d86 DE=7f7f
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=00  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 31: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=0e5e sp=7eca
+         sysvar: CHARS=3c00,$5C78=00  ce=116750 rise=58375 fill=0 ver=505 HL=4037 DE=4038
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=38  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 32: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=0e5d sp=7eca
+         sysvar: CHARS=3c00,$5C78=01  ce=116751 rise=58375 fill=0 ver=0 HL=4b5f DE=4b60
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=38  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 33: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=196608 wht=110592 border=7 pc=0e5d sp=7eca
+         sysvar: CHARS=3c00,$5C78=02  ce=116750 rise=58375 fill=0 ver=0 HL=5692 DE=5693
+         ram: R0[4000]=00 R0[5800]=00 ATTR_T=38  buf bits=00 attr=00 sel=0
+         black rows: v=48..431 (2x picture: banner 400..431)
+FRAME 34: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=82688 wht=224512 border=7 pc=0be8 sp=7ec0
+         sysvar: CHARS=3c00,$5C78=03  ce=116750 rise=58375 fill=0 ver=0 HL=5ae2 DE=3d90
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=00 attr=38 sel=0
+         black rows: v=48..213 (2x picture: banner 400..431)
+FRAME 35: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=15ff sp=7eca
+         sysvar: CHARS=3c00,$5C78=04  ce=116751 rise=58376 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 36: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=10b2 sp=7ec8
+         sysvar: CHARS=3c00,$5C78=04  ce=116750 rise=58375 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 37: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=15e8 sp=7ecb
+         sysvar: CHARS=3c00,$5C78=05  ce=116750 rise=58375 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 38: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=15e8 sp=7eca
+         sysvar: CHARS=3c00,$5C78=06  ce=116751 rise=58375 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 39: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=15ed sp=7eca
+         sysvar: CHARS=3c00,$5C78=07  ce=116750 rise=58375 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 40: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=15eb sp=7eca
+         sysvar: CHARS=3c00,$5C78=08  ce=116750 rise=58375 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 41: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=1601 sp=7ecc
+         sysvar: CHARS=3c00,$5C78=09  ce=116751 rise=58376 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 42: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=10b4 sp=7ec8
+         sysvar: CHARS=3c00,$5C78=09  ce=116750 rise=58375 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 43: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=15e3 sp=7ece
+         sysvar: CHARS=3c00,$5C78=0a  ce=116750 rise=58375 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 44: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=15df sp=7ece
+         sysvar: CHARS=3c00,$5C78=0b  ce=116751 rise=58375 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 45: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=15e1 sp=7ecd
+         sysvar: CHARS=3c00,$5C78=0c  ce=116750 rise=58375 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 46: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=15e2 sp=7ece
+         sysvar: CHARS=3c00,$5C78=0d  ce=116750 rise=58375 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 47: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=1600 sp=7ecc
+         sysvar: CHARS=3c00,$5C78=0e  ce=116751 rise=58376 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 48: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=10b2 sp=7ec8
+         sysvar: CHARS=3c00,$5C78=0e  ce=116750 rise=58375 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 49: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=10b4 sp=7ec8
+         sysvar: CHARS=3c00,$5C78=0f  ce=116750 rise=58375 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 50: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=1601 sp=7ecd
+         sysvar: CHARS=3c00,$5C78=10  ce=116751 rise=58375 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+FRAME 51: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=1228 wht=305972 border=7 pc=15ff sp=7eca
+         sysvar: CHARS=3c00,$5C78=11  ce=116750 rise=58375 fill=0 ver=0 HL=107f DE=0006
+         ram: R0[4000]=00 R0[5800]=38 ATTR_T=38  buf bits=3c attr=38 sel=0
+         black rows: v=416..431 (2x picture: banner 400..431)
+--------------------------------------------------------------
+SIM end: 52 frames, 356812 M1 cycles, INTA=17, starts=1, filler=16257, vec=1
+last M1 (ring):
+  [12] 10a9 cb
+  [13] 10ac c4
+  [14] 10af a7
+  [15] 10b0 fd
+  [16] 10b1 cb
+  [17] 10b4 c8
+  [18] 15fe e1
+  [19] 15ff d9
+  [20] 1600 c9
+  [21] 15e1 d8
+  [22] 15e2 28
+  [23] 15de cd
+  [24] 15e6 d9
+  [25] 15e7 e5
+  [26] 15e8 2a
+  [27] 15eb 23
+  [28] 15ec 23
+  [29] 15ed 18
+  [30] 15f7 5e
+  [31] 15f8 23
+  [0] 15f9 56
+  [1] 15fa eb
+  [2] 15fb cd
+  [3] 162c e9
+  [4] 10a8 fd
+  [5] 10a9 cb
+  [6] 10ac c4
+  [7] 10af a7
+  [8] 10b0 fd
+  [9] 10b1 cb
+  [10] 10b4 c8
+  [11] 15fe e1
+M1 trace:
+  0: 0000 f3
+  1: 0001 af
+  2: 0002 11
+  3: 0005 c3
+  4: 11cb 47
+  5: 11cc 3e
+  6: 11ce d3
+  7: 11d0 3e
+  8: 11d2 ed
+  9: 11d3 47
+  10: 11d4 00
+  11: 11d5 00
+  12: 11d6 00
+  13: 11d7 00
+  14: 11d8 00
+  15: 11d9 00
+  16: 11da 62
+  17: 11db 6b
+  18: 11dc 36
+  19: 11de 2b
+  20: 11df bc
+  21: 11e0 20
+  22: 11dc 36
+  23: 11de 2b
+RESULT: PASS
+--------------------------------------------------------------
+tb_zx_top.v:288: $finish called at 11116005550000 (1ps)

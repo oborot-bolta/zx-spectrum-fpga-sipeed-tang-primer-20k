@@ -1,0 +1,77 @@
+VCD info: dumpfile tb_usb_host.vcd opened for output.
+[8000] model rep_avail=x rep=xxxxxxxxxxxxxxxx tog=x await=x
+[25000] model rep_avail=0 rep=0000000000000000 tog=0 await=0
+[208000] dbg 1
+[308000] rxcmd 02
+[3000622000] dbg 2
+[3000855000] rxcmd 00
+[23000222000] rxcmd 02
+[25000075000] dbg 3
+[25000225000] dbg 4
+[25001058000] setup seen (1)
+[25001158000] sie done res=0 len=0 pid=d2
+[25001775000] sie done res=0 len=0 pid=4b
+[25001842000] dbg 5
+[30001658000] dbg 6
+[30002292000] setup seen (2)
+[30002392000] sie done res=0 len=0 pid=d2
+[30003008000] sie done res=0 len=0 pid=4b
+[30003075000] dbg 7
+[30003858000] setup seen (3)
+[30003958000] sie done res=0 len=0 pid=d2
+[30004575000] sie done res=0 len=0 pid=4b
+[30005425000] setup seen (4)
+[30005525000] sie done res=0 len=0 pid=d2
+[30006275000] sie done res=0 len=0 pid=d2
+[30006891000] sie done res=0 len=0 pid=4b
+control transfers seen: 4
+[30006941000] RUN: enumeration done
+[30006958000] dbg 8
+[30006975000] model rep_avail=1 rep=0000000000000000 tog=0 await=0
+PASS idle mask=0000000000
+[31007051000] sie done res=0 len=0 pid=4b
+[32007011000] sie done res=0 len=0 pid=4b
+[33006971000] sie done res=0 len=0 pid=4b
+[34006931000] sie done res=0 len=0 pid=4b
+[35006891000] sie done res=0 len=0 pid=4b
+[36006851000] sie done res=0 len=0 pid=4b
+[37006811000] sie done res=0 len=0 pid=4b
+[38006771000] sie done res=0 len=0 pid=4b
+[39006731000] sie done res=0 len=0 pid=4b
+[40006691000] sie done res=0 len=0 pid=4b
+[40007375000] model rep_avail=0 rep=0000000000040000 tog=1 await=0
+[40007391000] sie done res=0 len=8 pid=c3
+[40007425000] report xx00000000040000 -> mask 0000000020
+PASS key A mask=0000000020
+[40007491000] model rep_avail=1 rep=0000000000280001 tog=1 await=0
+[41006651000] sie done res=0 len=8 pid=c3
+[42006611000] sie done res=0 len=8 pid=c3
+[43006571000] sie done res=0 len=8 pid=c3
+[44006531000] sie done res=0 len=8 pid=c3
+[45006491000] sie done res=0 len=8 pid=c3
+[46006451000] sie done res=0 len=8 pid=c3
+[47006411000] sie done res=0 len=8 pid=c3
+[48006371000] sie done res=0 len=8 pid=c3
+[49006331000] sie done res=0 len=8 pid=c3
+[50006291000] sie done res=0 len=8 pid=c3
+[50006975000] model rep_avail=0 rep=0000000000280001 tog=0 await=0
+[50006991000] sie done res=0 len=8 pid=4b
+[50007025000] report xx00000000280001 -> mask 1040000000
+PASS ctrl+enter mask=1040000000
+[50007091000] model rep_avail=1 rep=0000000000000000 tog=0 await=0
+[51006251000] sie done res=0 len=8 pid=4b
+[52006211000] sie done res=0 len=8 pid=4b
+[53006171000] sie done res=0 len=8 pid=4b
+[54006131000] sie done res=0 len=8 pid=4b
+[55006091000] sie done res=0 len=8 pid=4b
+[56006051000] sie done res=0 len=8 pid=4b
+[57006011000] sie done res=0 len=8 pid=4b
+[58005971000] sie done res=0 len=8 pid=4b
+[59005931000] sie done res=0 len=8 pid=4b
+[60005891000] sie done res=0 len=8 pid=4b
+[60006575000] model rep_avail=0 rep=0000000000000000 tog=1 await=0
+[60006591000] sie done res=0 len=8 pid=c3
+[60006625000] report xx00000000000000 -> mask 0000000000
+PASS release mask=0000000000
+TEST PASS
+tb_usb_host.v:199: $finish called at 60006657971 (1ps)

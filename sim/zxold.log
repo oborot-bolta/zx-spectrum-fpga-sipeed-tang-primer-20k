@@ -1,0 +1,133 @@
+FRAME 0: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=0 bw=0 border=7 pc=11e1 sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116750 rise=58376 fill=1824 ver=0 HL=f23b DE=ffff
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=1
+         cell(v10): c0 bits=xx attr=xx  c20 bits=xx attr=xx  other=0 first rgb=0000 @v0 h0
+FRAME 1: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=0 bw=0 border=7 pc=11dc sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116750 rise=58375 fill=1824 ver=0 HL=eb1b DE=ffff
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=1
+         cell(v10): c0 bits=xx attr=xx  c20 bits=xx attr=xx  other=0 first rgb=0000 @v0 h0
+FRAME 2: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=0 bw=0 border=7 pc=11dd sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116751 rise=58375 fill=1825 ver=0 HL=e3fb DE=ffff
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=0
+         cell(v10): c0 bits=xx attr=xx  c20 bits=xx attr=xx  other=0 first rgb=0000 @v0 h0
+FRAME 3: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=0 bw=0 border=7 pc=11df sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116750 rise=58375 fill=1824 ver=0 HL=dcdb DE=ffff
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=1
+         cell(v10): c0 bits=xx attr=xx  c20 bits=xx attr=xx  other=0 first rgb=0000 @v0 h0
+  WARN only 0 black pixels (copyright banner missing)
+  WARN only 0 white pixels (CLS/font path?)
+FRAME 4: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=0 bw=0 border=7 pc=11e0 sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116750 rise=58375 fill=1824 ver=0 HL=d5ba DE=ffff
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=1
+         cell(v10): c0 bits=xx attr=xx  c20 bits=xx attr=xx  other=0 first rgb=0000 @v0 h0
+  WARN only 0 black pixels (copyright banner missing)
+  WARN only 0 white pixels (CLS/font path?)
+FRAME 5: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=0 bw=0 border=7 pc=11e2 sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116751 rise=58375 fill=1824 ver=0 HL=ce9a DE=ffff
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=1
+         cell(v10): c0 bits=xx attr=xx  c20 bits=xx attr=xx  other=0 first rgb=0000 @v0 h0
+  WARN only 0 black pixels (copyright banner missing)
+  WARN only 0 white pixels (CLS/font path?)
+FRAME 6: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=0 bw=0 border=7 pc=11dd sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116750 rise=58376 fill=1825 ver=0 HL=c77a DE=ffff
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=0
+         cell(v10): c0 bits=xx attr=xx  c20 bits=xx attr=xx  other=0 first rgb=0000 @v0 h0
+  WARN only 0 black pixels (copyright banner missing)
+  WARN only 0 white pixels (CLS/font path?)
+FRAME 7: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=0 bw=0 border=7 pc=11de sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116750 rise=58375 fill=1824 ver=0 HL=c05a DE=ffff
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=0
+         cell(v10): c0 bits=xx attr=xx  c20 bits=xx attr=xx  other=0 first rgb=0000 @v0 h0
+  WARN only 0 black pixels (copyright banner missing)
+  WARN only 0 white pixels (CLS/font path?)
+FRAME 8: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=0 bw=0 border=7 pc=11df sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116751 rise=58375 fill=1824 ver=0 HL=b939 DE=ffff
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=1
+         cell(v10): c0 bits=xx attr=xx  c20 bits=xx attr=xx  other=0 first rgb=0000 @v0 h0
+  WARN only 0 black pixels (copyright banner missing)
+  WARN only 0 white pixels (CLS/font path?)
+FRAME 9: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=0 bw=0 border=7 pc=11e1 sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116750 rise=58375 fill=1824 ver=0 HL=b219 DE=ffff
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=1
+         cell(v10): c0 bits=xx attr=xx  c20 bits=xx attr=xx  other=0 first rgb=0000 @v0 h0
+  WARN only 0 black pixels (copyright banner missing)
+  WARN only 0 white pixels (CLS/font path?)
+FRAME 10: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=0 bw=0 border=7 pc=11dc sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116750 rise=58375 fill=1824 ver=0 HL=aaf9 DE=ffff
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=1
+         cell(v10): c0 bits=xx attr=xx  c20 bits=xx attr=xx  other=0 first rgb=0000 @v0 h0
+  WARN only 0 black pixels (copyright banner missing)
+  WARN only 0 white pixels (CLS/font path?)
+FRAME 11: clk=420000 den=307200 lcd_de=307200 hs=50400 vs=1600 blk=0 wht=0 bw=0 border=7 pc=11dd sp=ffff
+         sysvar: CHARS=xxxx,$5C78=xx  ce=116751 rise=58376 fill=1825 ver=0 HL=a3d9 DE=ffff
+         ram: R0[4000]=xx R0[5800]=xx ATTR_T=xx  buf bits=xx attr=xx sel=1
+         cell(v10): c0 bits=xx attr=xx  c20 bits=xx attr=xx  other=0 first rgb=0000 @v0 h0
+  WARN only 0 black pixels (copyright banner missing)
+  WARN only 0 white pixels (CLS/font path?)
+--------------------------------------------------------------
+SIM end: 12 frames, 94379 M1 cycles, INTA=0, starts=1, filler=0, vec=0
+last M1 (ring):
+  [11] 11de 2b
+  [12] 11df bc
+  [13] 11e0 20
+  [14] 11dc 36
+  [15] 11de 2b
+  [16] 11df bc
+  [17] 11e0 20
+  [18] 11dc 36
+  [19] 11de 2b
+  [20] 11df bc
+  [21] 11e0 20
+  [22] 11dc 36
+  [23] 11de 2b
+  [24] 11df bc
+  [25] 11e0 20
+  [26] 11dc 36
+  [27] 11de 2b
+  [28] 11df bc
+  [29] 11e0 20
+  [30] 11dc 36
+  [31] 11de 2b
+  [0] 11df bc
+  [1] 11e0 20
+  [2] 11dc 36
+  [3] 11de 2b
+  [4] 11df bc
+  [5] 11e0 20
+  [6] 11dc 36
+  [7] 11de 2b
+  [8] 11df bc
+  [9] 11e0 20
+  [10] 11dc 36
+M1 trace:
+  0: 0000 f3
+  1: 0001 af
+  2: 0002 11
+  3: 0005 c3
+  4: 11cb 47
+  5: 11cc 3e
+  6: 11ce d3
+  7: 11d0 3e
+  8: 11d2 ed
+  9: 11d3 47
+  10: 11d4 00
+  11: 11d5 00
+  12: 11d6 00
+  13: 11d7 00
+  14: 11d8 00
+  15: 11d9 00
+  16: 11da 62
+  17: 11db 6b
+  18: 11dc 36
+  19: 11de 2b
+  20: 11df bc
+  21: 11e0 20
+  22: 11dc 36
+  23: 11de 2b
+  ERROR no M1 fetch at $0038 (IM1 vector)
+  ERROR no INTA observed (ULA INT path)
+  ERROR KSCAN did not sweep all 8 masks (seen=0...)
+  ERROR key F (row 1, col 3) was not seen
+RESULT: FAIL (4 errors)
+--------------------------------------------------------------
+tb_zx_top.v:296: $finish called at 2716005550000 (1ps)

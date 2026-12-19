@@ -1,0 +1,7 @@
+tb_usb_host.v:38: error: Unknown module type: usb_host
+tb_usb_host.v:56: error: Unknown module type: ulpi_phy
+3 error(s) during elaboration.
+*** These modules were missing:
+        ulpi_phy referenced 1 times.
+        usb_host referenced 1 times.
+***
