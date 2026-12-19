@@ -12,7 +12,7 @@
 
 Для SD: [`sd-card.zip`](sd-card.zip), 168 526 байт.
 SHA-256: `ac493a42088257332cf8159991d4ead18bdf4262322a56a2dad00574d267274e`.
-Распаковка и тесты TAP, TRD и General Sound — в [README проекта](../../README.md#sd-divmmc-и-esxdos).
+Распаковка и тесты TAP, TRD и General Sound — в [русском README проекта](../../README_RU.md#sd-divmmc-и-esxdos).
 
 Для использования готового релиза ничего собирать не нужно. Для повторной
 сборки нужен не только RTL: подготовьте Gowin EDA, `pyz80`, локальный
