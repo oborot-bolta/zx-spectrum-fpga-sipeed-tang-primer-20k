@@ -1,5 +1,7 @@
 [Русский — README_RU.md](README_RU.md)
 
+[User guide](doc/HOWTO_EN.md) · [Hardware](doc/HARDWARE_EN.md) · [UART](doc/COM22_EN.md) · [Release files](releases/m9-g23/README_EN.md)
+
 # ZX Spectrum FPGA for Sipeed Tang Primer 20K
 
 A ZX Spectrum-compatible FPGA core for the **Sipeed Tang Primer 20K SOM and Dock**

@@ -1,5 +1,7 @@
 [English](README.md) · **Русский**
 
+[Руководство](doc/HOWTO.md) · [Плата](doc/HARDWARE.md) · [UART](doc/COM22.md) · [Релиз](releases/m9-g23/README.md)
+
 # ZX Spectrum 48K на Sipeed Tang Primer 20K
 
 Полноценный клон ZX Spectrum 48K на FPGA GW2A-LV18PG256C8/I7 (Tang Primer 20K

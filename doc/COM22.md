@@ -1,3 +1,5 @@
+[English](COM22_EN.md) · **Русский** · [README](../README_RU.md) · [Руководство](HOWTO.md) · [Плата](HARDWARE.md) · [Релиз](../releases/m9-g23/README.md)
+
 # COM22: телеметрия платы и как с ней работать самому
 
 Для разбора `$9x` используйте `python sim/capstat.py --nmi sim/auto_cap22.bin 420 426`. Для обычной сборки (`DBG_STAT=0`, `AUTO_NMI=0`) этот протокол отключён: не запускайте `flash_and_cap.ps1` для неё.

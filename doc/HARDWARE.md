@@ -1,3 +1,5 @@
+[English](HARDWARE_EN.md) · **Русский** · [README](../README_RU.md) · [Руководство](HOWTO.md) · [UART](COM22.md) · [Релиз](../releases/m9-g23/README.md)
+
 # HARDWARE — Sipeed Tang Primer 20K (SOM + Dock) for ZX Spectrum FPGA
 
 *Таблицы пинов составлены 11.12.2026 по `constraints/zx_primer20k.cst`;

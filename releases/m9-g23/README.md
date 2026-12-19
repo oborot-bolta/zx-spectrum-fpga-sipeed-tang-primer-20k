@@ -1,3 +1,5 @@
+[English](README_EN.md) · **Русский** · [README](../../README_RU.md) · [Руководство](../../doc/HOWTO.md) · [Плата](../../doc/HARDWARE.md) · [UART](../../doc/COM22.md)
+
 # M9 G2.3 — образ для Tang Primer 20K
 
 - Исходники: `a7998aa` (`usb: support simultaneous HID devices behind a hub`).

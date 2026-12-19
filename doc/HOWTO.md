@@ -1,3 +1,5 @@
+[English](HOWTO_EN.md) · **Русский** · [README](../README_RU.md) · [Плата](HARDWARE.md) · [UART](COM22.md) · [Релиз](../releases/m9-g23/README.md)
+
 # ZX Spectrum FPGA — пошаговые инструкции
 
 **Актуальный релиз:** [M9 G2.3, 19.12.2026](../releases/m9-g23/README.md).
